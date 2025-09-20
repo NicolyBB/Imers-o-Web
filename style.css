@@ -1,0 +1,171 @@
+/* Limpeza de margem e padding para todos os elementos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Garante que padding e borda não aumentem o tamanho do elemento */
+}
+
+/* Importa a fonte para que o CSS possa usá-la */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+/* Cores e fontes raiz */
+:root {
+    --cor-primaria: #0A192F; /* Azul escuro - para títulos e texto principal */
+    --cor-secundaria: #bebeca; /* Cinza - para o fundo principal */
+    --cor-terciaria: #F0F8FF; /* Azul suave - para seções e elementos de destaque */
+    --cor-hover: #1E90FF; /* Azul vivo - para interações, como links e botões */
+    --cor-texto-principal: #333; /* Cinza escuro - para o texto do corpo */
+    --cor-borda: #4682B4; /* Azul aço - para bordas e linhas */
+}
+
+/* Estilos de texto para todo o corpo da página */
+body {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-texto-principal);
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Estilos para o cabeçalho e títulos */
+header {
+    background-color: var(--cor-secundaria);
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--cor-primaria);
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: var(--cor-primaria);
+    margin: 40px auto 20px;
+    text-align: center;
+}
+
+h3 {
+    font-size: 1.5rem;
+    color: var(--cor-primaria);
+    margin-bottom: 10px;
+}
+
+h4 {
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: var(--cor-borda);
+    margin-bottom: 20px;
+}
+
+p {
+    text-align: justify;
+}
+
+/* Borda da parte do Ranking */
+ol {
+    border-style: solid;
+    border-color: var(--cor-borda);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 10px auto;
+    font-size: large;
+    padding: 10px;
+    width: 30%;
+    color: var(--cor-primaria);
+    border-radius: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: var(--cor-terciaria);
+}
+
+ol a {
+    color: var(--cor-primaria);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+ol a:hover {
+    color: var(--cor-hover);
+    text-decoration: underline;
+}
+
+/* Estilos para a seção de biografia */
+section {
+    padding: 20px;
+    background-color: var(--cor-terciaria);
+    border-radius: 10px;
+    margin: 20px auto;
+    max-width: 900px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Contêiner que alinha texto e imagem lado a lado */
+.container {
+    display: flex;
+    align-items: center;
+    gap: 30px; /* Espaço entre o texto e a imagem */
+}
+
+/* Define as características das imagens */
+img {
+    max-width: 250px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform .3s ease-in-out;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--cor-primaria);
+    color: var(--cor-secundaria);
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.classe-navagecao {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Media Queries para responsividade */
+/* Para telas com largura máxima de 768px (tablets e celulares) */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    ol {
+        width: 80%;
+        flex-direction: column;
+        gap: 10px;
+        align-items: center; /* Centraliza os itens da lista */
+    }
+    
+    .container {
+        flex-direction: column; /* Altera o layout para empilhar itens */
+        text-align: center;
+    }
+    
+    img {
+        max-width: 100%; /* Garante que a imagem não ultrapasse a largura da tela */
+    }
+}
